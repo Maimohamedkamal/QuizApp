@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="css/style.css">
+<link type="image.jpg" rel="icon" href="./images/logo quiz.jpg">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizApp</title>
+</head>
+<body>
+    <section>
+
+   
+<div class="quizcontainer d-block">
+<select id="selectCategory">
+    <option value="" disabled selected >Select Category</option>
+    <option value="9">General Knowledge</option>
+    <option value="18">Science:Computers</option>
+    <option value="21">Sports</option>
+    <option value="27">Animals</option>
+    <option value="25">Art</option>
+    <option value="23">History</option>
+</select>
+
+<select id="selectLevel">
+    <option disabled selected >Select level</option>
+    <option value="hard">Hard</option>
+    <option value="medium">Medium</option>
+    <option value="easy">Easy</option>
+   
+</select>
+
+
+
+<input type="number" name="" id="numberQuestions" placeholder="number of questions">
+
+<button id="StartBut">Start Now</button>
+
+
+</div>
+ 
+<div class="questioncontainer d-none" >
+   
+</div> 
+
+
+
+
+</section>
+
+
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src='js/index.js'  type="module"></script>
+</body>
+</html>
